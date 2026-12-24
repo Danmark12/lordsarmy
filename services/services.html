@@ -140,9 +140,34 @@ nav.scrolled .hamburger span{background:var(--crimson)}
 .cta-verse p{font-size:1.05rem;font-style:italic;color:rgba(255,255,255,.75);line-height:1.75;font-family:'Cinzel',serif;margin-bottom:12px}
 .cta-verse cite{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal}
 
-#btt{position:fixed;bottom:96px;right:30px;z-index:500;width:40px;height:40px;background:var(--crimson);color:#fff;border:none;cursor:pointer;font-size:.8rem;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateY(16px);transition:all .4s;pointer-events:none}
-#btt.show{opacity:1;transform:translateY(0);pointer-events:auto}
-#btt:hover{background:var(--crimson-deep)}
+#btt {
+  position: fixed;
+  bottom: 30px;        /* was 96px */
+  right: 30px;
+  z-index: 500;
+  width: 40px;
+  height: 40px;
+  background: var(--crimson);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: .8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: all .4s;
+  pointer-events: none;
+}
+#btt.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+#btt:hover {
+  background: var(--crimson-deep);
+}
 
 /* FOOTER */
 footer{background:var(--ink);color:rgba(255,255,255,.4);padding:80px 40px 36px;border-top:1px solid rgba(201,160,61,.2);position:relative;overflow:hidden}

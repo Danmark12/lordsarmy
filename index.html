@@ -428,11 +428,35 @@
     .legacy-name { font-family: 'Cinzel', serif; font-size: 0.95rem; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
     .legacy-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.7; }
 
-
-    /* ── BACK TO TOP ── */
-    #btt { position: fixed; bottom: 96px; right: 30px; z-index: 500; width: 40px; height: 40px; background: var(--crimson); color: #fff; border: none; cursor: pointer; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; opacity: 0; transform: translateY(16px); transition: all 0.4s; pointer-events: none; }
-    #btt.show { opacity: 1; transform: translateY(0); pointer-events: auto; }
-    #btt:hover { background: var(--crimson-deep); }
+/* ── BACK TO TOP ── */
+#btt {
+  position: fixed;
+  bottom: 30px;        /* was 96px */
+  right: 30px;
+  z-index: 500;
+  width: 40px;
+  height: 40px;
+  background: var(--crimson);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: all 0.4s;
+  pointer-events: none;
+}
+#btt.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+#btt:hover {
+  background: var(--crimson-deep);
+}
 
     /* ── FOOTER (centered, clean) ── */
     footer {
@@ -779,7 +803,7 @@
       <div class="feature-accent"></div>
       <div class="feature-accent-bl"></div>
       <div class="feature-img-frame">
-        <img src="images/8/2.JPG" alt="Lord's ARMY in Guide Magazine" loading="lazy">
+        <img src="images/8/2.jpg" alt="Lord's ARMY in Guide Magazine" loading="lazy">
         <div class="feature-img-overlay"></div>
       </div>
     </div>
